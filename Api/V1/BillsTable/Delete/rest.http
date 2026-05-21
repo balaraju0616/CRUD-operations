@@ -1,0 +1,1 @@
+DELETE http://localhost:3000/Api/V1/BillsTable/Delete/2

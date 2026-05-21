@@ -1,0 +1,11 @@
+POST http://localhost:3000/Api/V1/BillsTable/Alter/1
+Content-Type: application/json
+
+{
+  "LedgerName": "Balu Traders",
+  "LedgerParentName": "Sales",
+  "LedgerGST": "36ABCDE1234F1Z5",
+  "InvoiceNo": 101,
+  "InvoiceDate": "2026-05-21",
+  "InvoiceStateCode": "36"
+}

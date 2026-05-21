@@ -1,0 +1,11 @@
+POST http://localhost:3000/Api/V1/BillsTable/Insert
+Content-Type: application/json
+
+{
+  "LedgerName": "Test",
+  "LedgerParentName": "Sales",
+  "LedgerGST": "123",
+  "InvoiceNo": "1001",
+  "InvoiceDate": "2026-05-21",
+  "InvoiceStateCode": "36"
+}
